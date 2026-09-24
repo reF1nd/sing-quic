@@ -11,7 +11,10 @@ require (
 	golang.org/x/sync v0.22.0
 )
 
-replace github.com/sagernet/quic-go => github.com/reF1nd/quic-go v0.66.0-sing-box-mod.1.0.20261228161451-ae87391b3e47
+replace (
+	github.com/sagernet/quic-go => github.com/reF1nd/quic-go v0.66.0-sing-box-mod.1.0.20261228161514-c46356288b63
+	github.com/sagernet/sing => github.com/reF1nd/sing v0.9.7-0.20261231121055-b79f9b890b11
+)
 
 require (
 	github.com/andybalholm/brotli v1.0.6 // indirect
