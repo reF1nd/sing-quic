@@ -14,7 +14,7 @@ require (
 
 replace (
 	github.com/sagernet/quic-go => github.com/reF1nd/quic-go v0.66.0-sing-box-mod.1.0.20261203041547-fd02a6cddbee
-	github.com/sagernet/sing => github.com/reF1nd/sing v0.9.7-0.20261223120942-13472c3e0f8a
+	github.com/sagernet/sing => github.com/reF1nd/sing v0.9.7-0.20261223121001-b46d6d09a188
 )
 
 require (
