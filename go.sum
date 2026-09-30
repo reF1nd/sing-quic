@@ -8,8 +8,8 @@ github.com/metacubex/utls v1.9.0-alpha.1 h1:0tE4Pi5eoGnhEvS+ZZvVhEpZh5Ugo2nDQM+6
 github.com/metacubex/utls v1.9.0-alpha.1/go.mod h1:kncGGVhFaoGn5M3pFe3SXhZCzsbCJayNOH4UEqTKTko=
 github.com/quic-go/qpack v0.6.0 h1:g7W+BMYynC1LbYLSqRt8PBg5Tgwxn214ZZR34VIOjz8=
 github.com/quic-go/qpack v0.6.0/go.mod h1:lUpLKChi8njB4ty2bFLX2x4gzDqXwUpaO1DP9qMDZII=
-github.com/reF1nd/quic-go v0.66.0-sing-box-mod.1.0.20261228161514-c46356288b63 h1:7x6Q0MCyKOPsloR9Wr+nVT/n+DAWPxp9JsUJORcY4Lo=
-github.com/reF1nd/quic-go v0.66.0-sing-box-mod.1.0.20261228161514-c46356288b63/go.mod h1:kLhxSpLBNhUxQc4aLAR4uuvLp6DMFz15QDlzE7y0hvY=
+github.com/reF1nd/quic-go v0.66.0-sing-box-mod.1.0.20261228161518-e5829c0fecae h1:RKDR1TqsVkcWIUhR3KkTgk+t1zrSqBqhHTjIQ3PBvug=
+github.com/reF1nd/quic-go v0.66.0-sing-box-mod.1.0.20261228161518-e5829c0fecae/go.mod h1:kLhxSpLBNhUxQc4aLAR4uuvLp6DMFz15QDlzE7y0hvY=
 github.com/reF1nd/sing v0.9.7-0.20261231121115-0378b1e5d520 h1:atH9IROKNbANRiRtXyd0Ny6cIYsGd8DD2rf+R1YQg4Q=
 github.com/reF1nd/sing v0.9.7-0.20261231121115-0378b1e5d520/go.mod h1:K3Owt3xPhHugvlnlPPxZJ/exXdaJfEPOTNorGk4AXjo=
 github.com/stretchr/testify v1.12.1 h1:EuwCh5fleGS7H32xRwO3wRGT7DxrDhLAT6FF8MpWDWE=
