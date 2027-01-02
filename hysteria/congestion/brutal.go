@@ -14,6 +14,7 @@ const (
 	minSampleCount             = 50
 	minAckRate                 = 0.8
 	congestionWindowMultiplier = 2
+	minCongestionWindowPackets = 2
 	debugPrintInterval         = 2
 )
 
@@ -73,7 +74,11 @@ func (b *BrutalSender) GetCongestionWindow() congestion.ByteCount {
 	if rtt <= 0 {
 		return 10240
 	}
-	return congestion.ByteCount(float64(b.bps) * rtt.Seconds() * congestionWindowMultiplier / b.ackRate)
+	cwnd := congestion.ByteCount(float64(b.bps) * rtt.Seconds() * congestionWindowMultiplier / b.ackRate)
+	if b.maxDatagramSize > 0 {
+		cwnd = max(cwnd, minCongestionWindowPackets*b.maxDatagramSize)
+	}
+	return cwnd
 }
 
 func (b *BrutalSender) OnPacketSent(sentTime monotime.Time, bytesInFlight congestion.ByteCount,
